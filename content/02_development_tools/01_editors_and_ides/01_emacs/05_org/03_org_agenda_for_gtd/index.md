@@ -9,7 +9,7 @@ bookHidden = false
 ## 需求分析 {#需求分析}
 
 `所有的设计都是基于需求的`. <br/>
-GTD 管理的是task 和project. (详见[GTD说明]({{< relref "09_gtd" >}})) <br/>
+GTD 管理的是task 和project. <br/>
 
 task 是非常小的任务, 符合GTD流程, 同时可以被GTD可视化展示 <br/>
 project 表明了项目的层级结构, 可以被GTD可视化展示, 但自身不符合GTD流程 <br/>
