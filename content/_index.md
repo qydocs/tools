@@ -1,0 +1,13 @@
++++
+title = "工具与软件"
+draft = false
+weight = 1
+bookCollapseSection = false
+bookHidden = false
++++
+
+对于工具类软件, 按需学习, 不要投入过多时间: <br/>
+
+-   大部分软件: 掌握基本使用方法, 能够满足日常使用即可. <br/>
+-   少部分软件: 对于日常高频使用的工具, 如 Emacs 等, 应达到熟练使用的程度. <br/>
+
