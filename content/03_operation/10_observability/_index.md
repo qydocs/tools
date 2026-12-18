@@ -1,13 +1,10 @@
----
-title: "可观测性"
-draft: false
-weight: 20
-bookCollapseSection: false
-bookHidden: false
-params:
-  bookFlatSection: true
-  bookIcon: flowchart
----
++++
+title = "可观测性"
+draft = false
+weight = 10
+bookCollapseSection = true
+bookHidden = false
++++
 
 ## 背景介绍 {#背景介绍}
 

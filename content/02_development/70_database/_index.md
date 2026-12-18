@@ -1,7 +1,7 @@
 +++
-title = "网络分析"
+title = "数据库"
 draft = false
-weight = 80
+weight = 70
 bookCollapseSection = true
 bookHidden = false
 +++
