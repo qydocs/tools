@@ -6,5 +6,5 @@ bookCollapseSection = true
 bookHidden = false
 +++
 
-当前主要在使用Emacs <br/>
+当前主要在使用 Emacs <br/>
 
