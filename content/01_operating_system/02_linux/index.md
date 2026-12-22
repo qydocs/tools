@@ -10,7 +10,7 @@ bookHidden = false
 
 | 信息 | 命令                             |
 |----|--------------------------------|
-| cpu | [cat /proc/cpuinfo](#org3626d69) |
+| cpu | [cat /proc/cpuinfo](#orgf809bc8) |
 
 ---
 
@@ -21,27 +21,24 @@ bookHidden = false
 |----------|--------------------------|
 | linux发行版信息 | cat /etc/issue             |
 | kernel信息 | cat /proc/version, uname-a |
-| process    | [top](#org0104692)         |
-| memory     | [free](#orgf485528)        |
-| fd         | [查看与设置](#org0afef57)  |
-| socket     | [ss](#org45728ca), netstat |
+| process    | [top](#orge0c3f8e)         |
+| memory     | [free](#org6fce9e8)        |
+| fd         | [查看与设置](#orge9af9ea)  |
+| socket     | [ss](#orgbbf70bf), netstat |
 
 ---
 
 
 ## 常用命令 {#常用命令}
 
-| 命令                 | 信息                         |
-|--------------------|----------------------------|
-| &vert;               | 管道. 将 `前面的标准输出` 作为 `后面的标准输入` |
-| xargs                | 将 `前面的标准输出` 作为 `后面命令的参数` |
-| nohup                | 程序后台运行, 前缀, 占用标准输出 |
-| &amp;                | 程序后台运行, 后缀, 不占用标准输出 |
-| watch                | 周期性执行某个命令           |
-| crontab              | 定时任务                     |
-| sort                 | [排序](#org414eb69)          |
-| wc                   | 统计行数                     |
-| readelf, nm, objdump | 查看库的封装信息             |
+| 命令    | 信息                         |
+|-------|----------------------------|
+| &vert;  | 管道. 将 `前面的标准输出` 作为 `后面的标准输入` |
+| xargs   | 将 `前面的标准输出` 作为 `后面命令的参数` |
+| nohup   | 程序后台运行, 前缀, 占用标准输出 |
+| &amp;   | 程序后台运行, 后缀, 不占用标准输出 |
+| watch   | 周期性执行某个命令           |
+| crontab | 定时任务                     |
 
 ---
 
@@ -214,15 +211,5 @@ FRAG      0         0         0
     sysctl -w fs.nr_open=xxx <br/>
 
 </div>
-{{% /details %}}
-
-{{% details title="sort" %}}
-根据Ascii进行排序, 默认为升序 <br/>
-
--   u 去除重复行 <br/>
--   r 降序 <br/>
--   n 根据 `数值` 而非 `Ascii` 排序 <br/>
--   k, t  k指定列数, t指定分隔符 <br/>
--   f 会将小写字母都转换为大写字母来进行比较，亦即忽略大小写 <br/>
 {{% /details %}}
 
