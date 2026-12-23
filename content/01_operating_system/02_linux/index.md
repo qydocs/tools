@@ -10,7 +10,7 @@ bookHidden = false
 
 | 信息 | 命令                             |
 |----|--------------------------------|
-| cpu | [cat /proc/cpuinfo](#org8fe6c06) |
+| cpu | [cat /proc/cpuinfo](#org24ec7f5) |
 
 ---
 
@@ -21,10 +21,10 @@ bookHidden = false
 |----------|--------------------------|
 | linux发行版信息 | cat /etc/issue             |
 | kernel信息 | cat /proc/version, uname-a |
-| process    | [top](#orgc5e1c2e)         |
-| memory     | [free](#org2ba865d)        |
-| fd         | [查看与设置](#org3326cad)  |
-| socket     | [ss](#org85c4f54), netstat |
+| process    | [top](#org5545786)         |
+| memory     | [free](#org72be06c)        |
+| fd         | [查看与设置](#org012623b)  |
+| socket     | [ss](#orgc24a807), netstat |
 
 ---
 
